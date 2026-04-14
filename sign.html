@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSync – Sign In</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/sign.css">
+  <script>
+    if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark-mode');
+    }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">
+    <img src="assets/logo.png" alt="LearnSync">
+  </div>
+  <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="syncsupport.html">SyncSupport</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="login">Log in</button>
+    <button class="signup">Sign in</button>
+  </div>
+</header>
+
+<div class="page-wrapper">
+  <div class="back-btn">←</div>
+
+  <div class="container">
+    <div class="left">
+      <img src="assets/logo.png" alt="LearnSync Logo">
+      <p>
+        "Belajar lebih terarah bersama guru <br>
+        & materi terbaik"
+      </p>
+    </div>
+
+    <div class="right">
+      <h2>Sign in</h2>
+      <form>
+        <label>Nama lengkap</label>
+        <input type="text" placeholder="Masukkan nama lengkap">
+
+        <label>Email</label>
+        <input type="email" placeholder="Masukkan email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Buat password">
+
+        <label>Konfirmasi password</label>
+        <input type="password" placeholder="Ulangi password">
+
+        <button type="submit">Sign in</button>
+      </form>
+      <p class="login-link">Sudah punya akun? <a href="sign.html">Log in</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/sign.js"></script>
+</body>
+</html>

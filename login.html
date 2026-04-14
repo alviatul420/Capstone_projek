@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSync - Login Split</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Cek localStorage sebelum halaman dirender
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="logo">
+      <img src="assets/logo.png">
+    </div>
+
+   <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="syncsupport.html">SyncSupport</a></li>
+  </ul>
+
+    <div class="nav-right">
+      <button class="login">Log in</button>
+      <button class="signup">Sign in</button>
+    </div>
+  </header>
+
+    <div class="main-wrapper">
+        <section class="form-container">
+            <button class="back-btn">←</button>
+            <div class="form-content">
+                <div class="brand-logo-small">
+                    <img src="assets/logo.png" alt="">
+                </div>
+                <h1>Log in</h1>
+                <form>
+                    <div class="field">
+                        <label>Email Address</label>
+                        <div class="input-box">
+                            <i>✉</i>
+                            <input type="email" placeholder="example@gmail.com">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Password</label>
+                        <div class="input-box">
+                            <i>▼</i>
+                            <input type="password" value="password">
+                        </div>
+                    </div>
+                    <div class="options">
+                        <label><input type="checkbox"> Remember Me</label>
+                    </div>
+                    <button class="btn-submit">Log in</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="banner-card">
+            <div class="banner-inner">
+                <img src="assets/icon.png" alt="Icon" class="big-icon">
+                <p class="tagline">LearnSync</p>
+                <h2>Selamat Datang di LearnSync</h2>
+                <p class="description">
+                    LearnSync membantu kamu belajar lebih cepat dengan materi terstruktur, latihan nyata, dan pengalaman belajar yang nyaman. Mulai tingkatkan skill kamu sekarang.
+                </p>
+                <div class="quote-box">
+                    <p>“ Setiap langkah kecil hari ini adalah investasi untuk masa depanmu. ”</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSync - Profil Pengguna</title>
+    <link rel="stylesheet" href="css/profile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <main class="main-content">
+            <div class="header-wrapper">
+                <header class="logo-section">
+                    <div class="logo">
+                        <img src="assets/icon.png" alt="Logo" style="height: 40px; vertical-align: middle;"> 
+                        <strong>LearnSync</strong>
+                        <p>CONNECT. GROW. INNOVATE.</p>
+                    </div>
+                </header>
+
+                <div class="top-nav-right">
+                    <button class="btn-back" onclick="window.location.href='index.html'">
+                        Kembali ke Home <span>→</span>
+                    </button>
+                </div>
+            </div>
+
+            <section class="profile-card card">
+                <div class="profile-info">
+                    <div class="avatar">👤</div>
+                    <div class="user-detail">
+                        <h2 id="userName">Artn Xena</h2>
+                        <p>Murid Terverifikasi</p>
+                        <span class="badge">Level 5 Pemula ></span>
+                    </div>
+                </div>
+                <button class="btn-edit" id="editProfileBtn">Edit Profile</button>
+            </section>
+
+            <h3 class="section-title">Ringkasan Kursus</h3>
+            <div class="stats-grid">
+                <div class="card stat-item">
+                    <p>Diambil</p>
+                    <span class="stat-value">5</span>
+                </div>
+                <div class="card stat-item">
+                    <p>Selesai</p>
+                    <span class="stat-value">34</span>
+                </div>
+                <div class="card stat-item">
+                    <p>Rata-rata</p>
+                    <span class="stat-value">88%</span>
+                </div>
+            </div>
+
+            <h3 class="section-title">Progres Belajar</h3>
+            <div class="card progress-card">
+                <div class="progress-header">
+                    <span>Matematika Dasar</span>
+                    <span id="progressText">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="mainProgress"></div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="card settings-card">
+                <h3>Pengaturan Akun</h3>
+                
+                <div class="setting-item email-box">
+                    <div class="setting-label">
+                        <small>Email</small>
+                        <p>artnxena@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="setting-item">
+                    <span>Notifikasi</span>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <span>Mode Gelap</span>
+                    <label class="switch">
+                        <input type="checkbox" id="darkModeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <button class="btn-logout" onclick="confirmLogout()">Keluar Akun</button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>

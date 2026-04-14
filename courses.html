@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSync - My Courses</title>
+    <link rel="stylesheet" href="css/courses.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="logo">
+      <img src="assets/logo.png">
+    </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="syncsupport.html">SyncSupport</a></li>
+        </ul>
+
+        <div class="user-profile">
+            <span>Artn Xena</span>
+            <div class="profile-circle">👤</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">My Courses</h2>
+        <div class="continue-banner">
+            <div class="banner-info">
+                <h3>Continue Learning</h3>
+                <p>Terakhir belajar : <strong>Bangun Datar</strong></p>
+            </div>
+            <button class="btn-continue">Lanjut Belajar</button>
+        </div>
+
+        <div class="course-main-card">
+            <div class="course-header">
+                <h4>Basic Matematika</h4>
+                <div class="stats">
+                    <span>Total Lessons: <strong>12</strong></span>
+                    <span>Coppleded: <strong>5</strong></span> <span class="percentage">5%</span>
+                </div>
+            </div>
+
+            <div class="course-grid">
+                <div class="course-item">
+                    <div class="card-img-container">
+                        <img src="assets/mtk.jpg" alt="Mathematics Course" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h5>Basic Matematika</h5>
+                        <p class="label-text">Total lessons <span class="float-right">12%</span></p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 42%;"></div>
+                        </div>
+                        <p class="sub-text">42% Completed</p>
+                        <span class="last-activity">Last activity: 2 hari yang lalu</span>
+                    </div>
+                </div>
+
+                <div class="course-item disabled">
+                    <div class="card-img-container">
+                        <img src="assets/infor.jpg" alt="Informatika Course" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h5>Informatika</h5>
+                        <div class="coming-soon-btn">This learning platform is coming soon</div>
+                    </div>
+                </div>
+
+                <div class="course-item disabled">
+                    <div class="card-img-container">
+                        <img src="assets/ekonomi.jpg" alt="Ekonomi Course" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h5>Ekonomi</h5>
+                        <div class="coming-soon-btn">This learning platform is coming soon</div>
+                    </div>
+                </div>
+            </div>
+        </div>   
+    </main>
+    <script src="js/courses.js"></script>
+
+</body>
+</html>

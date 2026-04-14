@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSync Support</title>
+    <link rel="stylesheet" href="css/syncsupport.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/logo.png" alt="Logo">
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="syncsupport.html" class="active">SyncSupport</a></li>
+        </ul>
+        <div class="user-profile" onclick="window.location.href='profile.html'">
+            <span id="navName">Artn Xena</span>
+            <div class="profile-circle">👤</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome-header">
+            <h1>Hello, <span id="welcomeName">Artn Xena</span>!</h1>
+            <p>Ada yang bisa kami bantu hari ini?</p>
+        </section>
+
+        <div class="search-section">
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Cari solusi (misal: 'Lupa sandi')">
+                <button id="searchBtn">Cari</button>
+            </div>
+            <p class="popular-topics">
+                <strong>Topik Populer :</strong> 
+                <span class="tag">Lupa Password</span> | 
+                <span class="tag">Join Kelas</span> | 
+                <span class="tag">Cek Nilai</span>
+            </p>
+        </div>
+
+        <section class="help-categories">
+            <h2>KATEGORI BANTUAN UTAMA</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-icon">👨‍🎓</div>
+                    <h3>Siswa</h3>
+                    <ul>
+                        <li>Join Kelas</li>
+                        <li>Upload Tugas</li>
+                        <li>Cek Nilai</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👩‍🏫</div>
+                    <h3>Pengajar</h3>
+                    <ul>
+                        <li>Buat Kuis</li>
+                        <li>Absensi</li>
+                        <li>Input Materi</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Akun & Teknis</h3>
+                    <ul>
+                        <li>Lupa Sandi</li>
+                        <li>Koneksi Zoom</li>
+                        <li>Error App</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="further-help">
+            <h2>BUTUH BANTUAN LEBIH LANJUT?</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <div class="icon-box">✉️</div>
+                        <div>
+                            <h4>KIRIM TIKET</h4>
+                            <p>Masalah rumit atau bug?<br>Tim kami akan membalas < 24 jam</p>
+                        </div>
+                    </div>
+                    <button class="btn-action" onclick="openTicket()">BUAT TIKET</button>
+                </div>
+
+                <div class="contact-card highlight">
+                    <div class="contact-info">
+                        <div class="icon-box">💬</div>
+                        <div>
+                            <h4>HUBUNGI LIVE CHAT</h4>
+                            <p>Butuh jawaban instan?<br>Agen kami tersedia (08.00-20.00 WIB)</p>
+                        </div>
+                    </div>
+                    <button class="btn-action" onclick="startChat()">MULAI CHAT</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
